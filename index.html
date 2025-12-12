@@ -1,0 +1,169 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whimzical Designs</title>
+    <link href="footer_style.css" rel="stylesheet">
+    <style type="text/css">
+      body {
+        background-color: #d470a2;
+        z-index: 1;
+      }
+
+      body::before {
+        content: "";
+        position: absolute;
+        background-image: url(background.png);
+        background-size: contain;
+        background-repeat: no-repeat;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 200%;
+        opacity: 0.6;
+        z-index: -1;
+      }
+
+      #art_statement {
+        font-style: italic;
+        font-size: 24px;
+        text-align: center;
+        margin-right: 20%;
+        margin-left: 20%;
+      }
+
+      .card-container {
+        display: flex;
+        justify-content: center;
+      }
+
+      .project_card {
+        border: 2px solid black;
+        border-radius: 25px;
+        width: 200px;
+        height: 200px;
+        padding: 2%;
+        margin: 3%;
+        float: left;
+        display: flex;
+        justify-content: center;
+        flex-wrap: nowrap;
+        align-items: center;
+        flex-direction: column;
+      }
+
+      .project_card > h1 {
+        font-size: 18px;
+      }
+
+      .project_card > p {
+        font-style: italic;
+        text-align: center;
+      }
+      a,
+      a:visited,
+      a:active {
+        color: turquoise;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div align="center">
+      <h1>Heather Velez</h1>
+      <h2>Introduction to Digital Studio Practice - Fall Semester</h2>
+      <br />
+      <p id="art_statement">
+        As a traditional material artist whose main medium is paint, it has been
+        an interesting journey exploring the realm of digital art. Although each
+        part of this was a project, I made sure every assignment had some kind
+        of reflection of myself. Exploring art in any form has always been a
+        passion of mine and this has been no different. Each project felt like a
+        trial and error until I found a way to do it that resonated with me and
+        also fit the project description. Please explore my adventures—and maybe
+        even give a few of these projects a go yourself!
+      </p>
+    </div>
+
+    <div class="card-container">
+      <div class="project_card">
+        <h1>Animated GIFs</h1>
+
+        <p>Static images turned into animated picture files.</p>
+        <br /><br />
+        <a href="Animated GIFs/Product.html">Go to Project Page</a>
+      </div>
+      <div class="project_card">
+        <h1>Bad Photoshop</h1>
+
+        <p>Photoshop that's not THAT bad</p>
+
+        <a href="Bad Photoshop\Product.html">Go to Project Page</a>
+      </div>
+      <div class="project_card">
+        <h1>Glitch &amp; Grit</h1>
+
+        <p>First HTML project showcasing bad glitch art</p>
+
+        <a href="Glitch%20&%20Grit/index.html">Go to Project Page</a>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="project_card">
+        <h1>P5.js Projects</h1>
+
+        <p>Who knew art could get so nerdy?</p>
+        <br />
+        <a href="P5_js/Product.html">Go to Project Page</a>
+      </div>
+      <div class="project_card">
+        <h1>Perfect Mask</h1>
+
+        <p>Masking tape can't save this one</p>
+
+        <a href="Perfect Mask/Product.html">Go to Project Page</a>
+      </div>
+      <div class="project_card">
+        <h1>Pixelated Project</h1>
+
+        <p>Up close and personal</p>
+
+        <a href="Pixelated/Product.html">Go to Project Page</a>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="project_card">
+        <h1>What If Project</h1>
+
+        <p>A token of appreciation. Meow!</p>
+
+        <a href="What_If/Product.html">Go to Project Page</a>
+      </div>
+    </div>
+    <footer>
+      <a href="">Whimzical Designs</a> © 2025 by <a href="">Heather Velez</a> is
+      licensed under
+      <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        >CC BY-NC-ND 4.0</a
+      ><img
+        src="https://mirrors.creativecommons.org/presskit/icons/cc.svg"
+        alt=""
+        style="max-width: 1em; max-height: 1em; margin-left: 0.2em"
+      /><img
+        src="https://mirrors.creativecommons.org/presskit/icons/by.svg"
+        alt=""
+        style="max-width: 1em; max-height: 1em; margin-left: 0.2em"
+      /><img
+        src="https://mirrors.creativecommons.org/presskit/icons/nc.svg"
+        alt=""
+        style="max-width: 1em; max-height: 1em; margin-left: 0.2em"
+      /><img
+        src="https://mirrors.creativecommons.org/presskit/icons/nd.svg"
+        alt=""
+        style="max-width: 1em; max-height: 1em; margin-left: 0.2em"
+      />
+    </footer>
+  </body>
+</html>

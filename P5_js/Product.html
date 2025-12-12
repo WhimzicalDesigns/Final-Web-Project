@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>P5.JS Project</title>
+    <style type="text/css">
+      body {
+        position: relative;
+        z-index: 1;
+      }
+
+      body::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url(Winter-background.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        opacity: 0.75;
+        z-index: -1;
+      }
+
+      ul {
+        list-style-type: none;
+        margin-right: 40px;
+      }
+
+      p#footnote_links {
+        font-style: italic;
+        font-size: 18px;
+      }
+
+      span#tools_header {
+        font-size: 32px;
+      }
+
+      #list_bullet {
+        font-weight: 700;
+        font-size: 18px;
+      }
+
+      #process_paragraph {
+        font-size: 18px;
+        font-style: italic;
+      }
+
+      #final_thoughts {
+        font-size: 18px;
+        font-style: italic;
+      }
+    </style>
+    <link href="../footer_style.css" rel="stylesheet">
+  </head>
+
+  <body>
+    <div align="center">
+      <h1>P5.JS Projects</h1>
+      <h2>Using P5.js to make art through coding</h2>
+
+      <a href="https://editor.p5js.org/WhimzicalDesignz/full/7r2ZArBWU">
+        <img
+          src="Tree_product.png"
+          alt="triangle forest"
+          height="240"
+          width="320"
+        />
+      </a>
+      <a href="https://editor.p5js.org/WhimzicalDesignz/full/n1bMJ02Ws">
+        <img
+          src="Self%20Portrait.png"
+          alt="Self-portrait"
+          height="320"
+          width="240"
+        />
+      </a>
+
+      <p id="footnote_links">Click the image to go to each project</p>
+
+      <span id="tools_header">Tools Used For This Project</span>
+      <br />
+      <ul>
+        <li>
+          <span id="list_bullet">&gt;</span>
+          <a href="https://www.p5js.org"> P5.js Website</a>
+        </li>
+      </ul>
+
+      <h2>Creative Process</h2>
+      <br />
+
+      <img
+        src="Tree_work.png"
+        alt="Tree Drawing Code and Preview"
+        width="40%"
+        height="40%"
+      />
+
+      <img
+        src="Portrait_Work.png"
+        alt="Portrait Drawing Code and Preview"
+        width="40%"
+        height="40%"
+        style="margin-left: 8%"
+      />
+
+      <br /><br />
+
+      <p id="process_paragraph">
+        Each image required a similar process. You have to use a code to create
+        a shape. Within each shape, it had it's own dimensions so you could set
+        the shape how you would like it. The image itself navigates along a
+        pixel grid. Where you place your shapes is along an x,y axis. You can
+        also fill in each shape using different methods, like RGB.
+      </p>
+
+      <h2>Final Project Thoughts</h2>
+
+      <blockquote id="final_thoughts">
+        In my tree landscape, I felt the need to express my love for winter. I
+        chose a snowy landscape design with multiple shades of green for the
+        trees. I added small circles for snow falling. I wanted my work to be
+        interactive, so I added a deer to follow the mouse so you could have it
+        cross the landscape. My self-portrait was a lot more straight forward. I
+        encountered the challenges of where my shapes first ended up on the page
+        as I put in their dimensions. I had to change the dimensions until I got
+        it placed where I wanted it. Remembering it worked along a grid made it
+        a little easier to know where to place the first point, then it was
+        fiddling with the other points after.
+      </blockquote>
+    </div>
+
+    <footer>
+      <a href="">Whimzical Designs</a> © 2025 by <a href="">Heather Velez</a> is
+      licensed under
+      <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        >CC BY-NC-ND 4.0</a
+      ><img
+        src="https://mirrors.creativecommons.org/presskit/icons/cc.svg"
+        alt=""
+        style="max-width: 1em; max-height: 1em; margin-left: 0.2em"
+      /><img
+        src="https://mirrors.creativecommons.org/presskit/icons/by.svg"
+        alt=""
+        style="max-width: 1em; max-height: 1em; margin-left: 0.2em"
+      /><img
+        src="https://mirrors.creativecommons.org/presskit/icons/nc.svg"
+        alt=""
+        style="max-width: 1em; max-height: 1em; margin-left: 0.2em"
+      /><img
+        src="https://mirrors.creativecommons.org/presskit/icons/nd.svg"
+        alt=""
+        style="max-width: 1em; max-height: 1em; margin-left: 0.2em"
+      />
+    </footer>
+  </body>
+</html>
